@@ -20212,3 +20212,4 @@ timestamp,buy,sell,spread,liq_buy,liq_sell,banks
 2026-12-13T09:20:15-04:00,1095.0,1093.6,1.400000000000091,48602,196667,Banco Plaza|Bank Transfer|Banco de Venezuela|Banco de Venezuela|Bank Transfer|Banco de Venezuela|Bank Transfer|Banco de Venezuela|Mercantil|Mercantil|Mercantil|Banco de Venezuela|Bank Transfer|Provincial|BBVA
 2026-12-13T09:30:15-04:00,1095.0,1095.0,0.0,66142,115495,Banco Plaza|Banesco|Bank Transfer|Banco de Venezuela|Banco de Venezuela|Banco de Venezuela|BBVA|Provincial|Mercantil|Mercantil|Mercantil|Bancamiga
 2026-12-13T09:40:16-04:00,1095.0,1095.0,0.0,23228,158177,Banco Plaza|Mercantil|Mercantil|Bank Transfer|Banco de Venezuela|Banco de Venezuela|BBVA|Provincial|Mercantil|Mercantil|Bancamiga|Mercantil
+2026-12-13T09:50:14-04:00,1094.8,1095.0,-0.20000000000004547,20840,158177,Bank Transfer|Banco de Venezuela|Banco Plaza|Banesco|Banesco|Banesco|BBVA|Provincial|Mercantil|Mercantil|Bancamiga|Mercantil
