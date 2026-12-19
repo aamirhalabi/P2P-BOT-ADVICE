@@ -20784,3 +20784,4 @@ timestamp,buy,sell,spread,liq_buy,liq_sell,banks
 2026-12-18T21:00:37-04:00,1095.0,1096.0,-1.0,190861,125123,R4 Banco Microfinanciero|Mercantil|Banesco|Banesco|Banesco|Bancamiga|Banco de Venezuela|Bancamiga|Banco de Venezuela|Bank Transfer|Banco de Venezuela
 2026-12-18T21:10:31-04:00,1095.0,1096.001,-1.0009999999999764,243162,57364,R4 Banco Microfinanciero|Banesco|Banesco|Bank Transfer|Banesco|Mercantil|Mercantil|Mercantil|Mercantil|Mercantil
 2026-12-18T21:20:29-04:00,1095.0,1096.0,-1.0,250637,92204,R4 Banco Microfinanciero|Banesco|Banesco|Banesco|Banco de Venezuela|Provincial|BBVA|Bancamiga|Provincial|Bancamiga|BBVA|Provincial
+2026-12-18T21:30:43-04:00,1096.699,1096.001,0.6980000000000928,276583,36577,Bank Transfer|Banesco|Banesco|Bank Transfer|Banco de Venezuela|Bank Transfer|Banco de Venezuela|Banco de Venezuela|Provincial|Banco de Venezuela|Banesco|Provincial|BBVA
